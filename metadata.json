@@ -1,0 +1,6 @@
+{
+  "name": "Open Dreams Visitor Management",
+  "description": "Modern digital visitor check-in, front-desk monitoring, and reporting system for Open Dreams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
